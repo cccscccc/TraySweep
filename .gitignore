@@ -1,0 +1,14 @@
+# Build outputs
+TraySweep.exe
+app.ico
+*.pdb
+
+# Diagnostics & logs
+scan_report.txt
+*.tmp
+*.log
+
+# IDE / temp
+bin/
+obj/
+.vs/
